@@ -1,5 +1,5 @@
 # Juhana Riihimäki
-## *System Engineer *
+## *System Engineer*
 ### skype: [jriihi][21] // jriihi@gmail.com // https://github.com/jriihi
 
 I have been working as programmer and system architect really for about two decades. I have a good understanding of programming techniques, tools, design patterns and language concepts like inheritance, polymorphism, duck typing, singletons, factories etc.
@@ -10,6 +10,10 @@ I have done mobile applications for series 40, MeeGo, Maemo, windows phone and a
 
 ### Skills
 Expert in Python, Java and good in Perl, Php, Java, and C#. Skilled in HTML/Javascript/CSS, with some C and C++ (mostly MeeGo and Maemo projects). Also experienced in ETL and XSL processing. Comfortable hacking with web-facing APIs and fluent in XML, JSON, OAuth, REST etc. I know my way around a Unix command line and sometimes tinker with VPS and other services in various parts of The Cloud. I have recently started to gain good knowledge with various web services like Microsoft Azure, Amazon AWS, and Salesforce Heroku. Yeah, some people have told me that I tend to downplay my skills a lot :) Also used CVS (yes that old CVS we all love ;)), subversion (SVN) and git. I have checked out also mercurial and other version control systems.
+
+### Languages
+Native: Finnish
+Good: English
 
 ### Recent Work
 #### AAC Global
