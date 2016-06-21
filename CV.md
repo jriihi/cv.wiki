@@ -4,7 +4,7 @@
 
 I have been working as programmer and system architect really for about two decades. I have a good understanding of programming techniques, tools, design patterns and language concepts like inheritance, polymorphism, duck typing, singletons, factories etc.
 
-I have parsed old indesign .inx XML structure for example for localization files and back with pure XSL and simple ant file call it :)
+I have parsed old indesign .inx XML structure for example for localization files and back with pure XSL and simple ant file to call it :)
 
 I have done mobile applications for series 40, MeeGo, Maemo, windows phone and android devices. I have done web design, HTML5, CSS, and javascript work also for multiple web applications. I have coded both server and client parts for various mobile client/server projects.
 
