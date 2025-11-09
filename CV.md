@@ -1,6 +1,6 @@
 # Juhana Riihimäki
 ## *System Engineer*
-### skype: [jriihi][21] // jriihi@gmail.com // https://github.com/jriihi
+### jriihi@gmail.com // https://github.com/jriihi
 
 I have been working as a programmer and system architect for over two decades. I have a good understanding of programming techniques, editors (Eclipse, Emacs, Visual Studio), design patterns, and language concepts like inheritance, polymorphism, and duck typing.
 
@@ -32,4 +32,4 @@ ASP.NET and scripts for various Windows server admin automation, etc.
 Leppävaaran ammattikoulu, Computer mechanic
 
 [1]: https://github.com/jriihi
-[21]: skype:jriihi?txt
+
