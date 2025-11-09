@@ -2,14 +2,14 @@
 ## *System Engineer*
 ### skype: [jriihi][21] // jriihi@gmail.com // https://github.com/jriihi
 
-I have been working as programmer and system architect really for about two decades. I have a good understanding of programming techniques, editors (Eclipse, Emacs, Visual Studio), design patterns and language concepts like inheritance, polymorphism, and duck typing.
+I have been working as programmer and system architect really for over two decades. I have a good understanding of programming techniques, editors (Eclipse, Emacs, Visual Studio), design patterns and language concepts like inheritance, polymorphism, and duck typing.
 
 I have parsed old InDesign .inx XML structure for example for localization files and back with pure XSL and simple ant file to call it :)
 
-I have done mobile applications for series 40, MeeGo, Maemo, windows phone and android devices. I have done web design, HTML5, CSS, and javascript work also for multiple web applications. I have coded both server and client parts for various mobile client/server projects.
+I have done mobile applications for Series 40, MeeGo, Maemo, Windows Phone and Android devices. I have done web design, HTML5, CSS, and javascript work also for multiple web applications. I have coded both server and client parts for various mobile client/server projects.
 
 ### Skills
-Expert in Python, Java and very good in Perl, Php, and C#. Skilled in SQL language and PostreSQL, Mysql, SQLite, Microsoft SQL Server databases, HTML/Javascript/CSS, with some C and C++ (mostly MeeGo and Maemo projects). Also experienced in ETL and XSL processing. Comfortable hacking with web-facing APIs and fluent in XML, JSON, and REST. I know my way around a Unix command line and sometimes tinker with VPS and other services in various parts of The Cloud. I have recently started to gain good knowledge with various web services like Microsoft Azure, Amazon AWS, and Salesforce Heroku. Yeah, some people have told me that I tend to downplay my skills a lot :) For version control I have used CVS (yes that old CVS we all love ;)), subversion (SVN) and git. I have checked out also mercurial and other version control systems just get an idea what's out there.
+Expert in Python, Java and very good in Perl, Php, and C#. Skilled in SQL language and PostreSQL, Mysql, SQLite, Microsoft SQL Server databases, HTML/Javascript/CSS, with some C and C++ (mostly MeeGo and Maemo projects). Also experienced in ETL and XSL processing. Comfortable hacking with web-facing APIs and fluent in XML, JSON, and REST. I know my way around a Unix command line and sometimes tinker with VPS and other services in various parts of The Cloud. I have recently started to gain good knowledge with various web services like Microsoft Azure, Amazon AWS, and Salesforce Heroku. Yeah, some people have told me that I tend to downplay my skills a lot :) For version control I have used CVS (yes that old CVS we all love ;)), Subversion (SVN) and Git. I have checked out also Mercurial and other version control systems just get an idea what's out there. Recently AI related stuff like LLMs, RAG, Vector databases, MCP, Langchain etc.
 
 ### Languages
 Native: Finnish
